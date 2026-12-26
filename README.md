@@ -4,7 +4,6 @@
 
 I like figuring out how web apps work, then finding where they don't.
 
-- 3rd of 688 teams in 0xV01D CTF 2026, with G4mra
 - CTF player with 0xDSC, Damietta Security Club
 - Top 2% on [TryHackMe](https://tryhackme.com/p/Sebie)
 
